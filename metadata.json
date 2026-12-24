@@ -1,0 +1,6 @@
+{
+  "name": "OUR WORLD",
+  "description": "Thế giới Giáng sinh 3D hai người của 2A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
